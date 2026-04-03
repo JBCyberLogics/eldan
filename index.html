@@ -1,0 +1,820 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <!-- Security Hardening -->
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://unpkg.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https://images.unsplash.com https://*.google.com https://*.googleapis.com; frame-src 'self' https://www.google.com;">
+  <meta http-equiv="X-Frame-Options" content="DENY">
+  <meta http-equiv="Referrer-Policy" content="strict-origin-when-cross-origin">
+  
+  <!-- Favicon -->
+  <link rel="icon" href="images/logo.png" type="image/png">
+  <title>Eldan Company Ltd – Partner for Organization Project Managers Since 2015</title>
+  <meta name="description" content="Leading partner for organization project managers in Kenya specializing in infrastructure development, security solutions, and procurement services. 10+ years of excellence.">
+  <meta name="keywords" content="organization project managers, infrastructure development, procurement services, security solutions, Eldan Company">
+  <meta property="og:title" content="Eldan Company Ltd – Project Management Excellence">
+  <meta property="og:description" content="10+ years delivering excellence in infrastructure, security, and procurement for organizations across Kenya.">
+  <meta property="og:type" content="website">
+  <link rel="canonical" href="https://eldancompany.co.ke/">
+  <!-- Structured Data -->
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"Eldan Company Ltd","url":"https://eldancompany.co.ke","logo":"https://eldancompany.co.ke/images/logo.png","foundingDate":"2015","address":{"@type":"PostalAddress","addressLocality":"Nairobi","addressCountry":"KE"},"contactPoint":{"@type":"ContactPoint","telephone":"+254-20-1234567","contactType":"customer service"}}</script>
+  <!-- Performance: DNS prefetch & preconnect for external CDNs -->
+  <link rel="dns-prefetch" href="https://unpkg.com">
+  <link rel="preconnect" href="https://unpkg.com" crossorigin>
+  <link rel="dns-prefetch" href="https://images.unsplash.com">
+  <!-- Preload critical assets for instant LCP -->
+  <link rel="preload" as="image" href="images/logo.png">
+  <link rel="preload" as="image" href="images/hero-bg.jpg">
+  <!-- Critical CSS first -->
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/navbar.css">
+</head>
+<body><!-- ══════════════════ HEADER ══════════════════ -->
+<header class="site-header">
+  <div class="header-inner">
+    <!-- Logo -->
+    <a href="index.html" class="site-logo" aria-label="Eldan Company Ltd – Home">
+      <img src="images/logo.png" alt="Eldan Logo" fetchpriority="high" style="height: 36px; border-radius: 4px; object-fit: contain;">
+      <div class="logo-text">
+        <span class="logo-name">Eldan Company</span>
+      </div>
+    </a>
+
+    <!-- Desktop Nav -->
+    <nav class="main-nav" aria-label="Main Navigation">
+      <div class="nav-item">
+        <a href="index.html" class="nav-link active">Home</a>
+      </div>
+
+      <!-- Features Dropdown (Eldan Sourcing/Services) -->
+      <div class="nav-item">
+        <button class="nav-link" aria-haspopup="true" aria-expanded="false">
+          Features <i data-lucide="chevron-down"></i>
+        </button>
+        <div class="nav-dropdown dropdown-grid cols-2">
+          <a href="services.html" class="dropdown-item">
+            <div class="dropdown-item-title">Infrastructure</div>
+            <div class="dropdown-item-desc">Road building, civil engineering, and urban development.</div>
+          </a>
+          <a href="services.html" class="dropdown-item">
+            <div class="dropdown-item-title">Security</div>
+            <div class="dropdown-item-desc">Integrated security systems and risk management.</div>
+          </a>
+          <a href="services.html" class="dropdown-item">
+            <div class="dropdown-item-title">Procurement</div>
+            <div class="dropdown-item-desc">Government supply chain and technical sourcing.</div>
+          </a>
+          <a href="portfolio.html" class="dropdown-item">
+            <div class="dropdown-item-title">Projects</div>
+            <div class="dropdown-item-desc">Explore our completed organizational projects.</div>
+          </a>
+        </div>
+      </div>
+
+
+      <!-- About Dropdown -->
+      <div class="nav-item">
+        <button class="nav-link" aria-haspopup="true" aria-expanded="false">
+          Company <i data-lucide="chevron-down"></i>
+        </button>
+        <div class="nav-dropdown">
+          <a href="about.html" class="dropdown-item">
+            <div class="dropdown-item-icon-wrap">
+              <i data-lucide="book-open" class="dropdown-item-icon"></i>
+              <div class="dropdown-item-title">Our Story</div>
+            </div>
+          </a>
+          <a href="news.html" class="dropdown-item">
+            <div class="dropdown-item-icon-wrap">
+              <i data-lucide="life-buoy" class="dropdown-item-icon"></i>
+              <div class="dropdown-item-title">Latest News</div>
+            </div>
+          </a>
+          <a href="contact.html" class="dropdown-item">
+            <div class="dropdown-item-icon-wrap">
+              <i data-lucide="info" class="dropdown-item-icon"></i>
+              <div class="dropdown-item-title">Contact Us</div>
+            </div>
+          </a>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Actions -->
+    <div class="header-actions">
+      <button class="theme-toggle" id="theme-toggle" aria-label="Toggle theme">
+        <i data-lucide="moon" class="icon-moon"></i>
+        <i data-lucide="sun" class="icon-sun"></i>
+      </button>
+      <a href="contact.html" class="btn btn-primary btn-sm">Request Proposal</a>
+      
+      <!-- Mobile Trigger -->
+      <button class="mobile-trigger" aria-label="Toggle menu" aria-expanded="false">
+        <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <rect class="line-1" x="3" y="6" width="14" height="2" rx="1" fill="currentColor"/>
+          <rect class="line-2" x="3" y="9" width="14" height="2" rx="1" fill="currentColor"/>
+          <rect class="line-3" x="3" y="12" width="14" height="2" rx="1" fill="currentColor"/>
+        </svg>
+      </button>
+    </div>
+  </div>
+
+  <!-- Mobile Nav Panel -->
+  <div class="mobile-nav-panel">
+    <div class="mobile-nav-item">
+      <a href="index.html" class="mobile-nav-link active">Home</a>
+    </div>
+    
+    <div class="mobile-nav-item">
+      <button class="mobile-submenu-title">
+        Services <i data-lucide="chevron-down" class="submenu-arrow"></i>
+      </button>
+      <div class="mobile-submenu-list">
+        <a href="services.html" class="mobile-submenu-link">Infrastructure</a>
+        <a href="services.html" class="mobile-submenu-link">Security</a>
+        <a href="services.html" class="mobile-submenu-link">Procurement</a>
+        <a href="portfolio.html" class="mobile-submenu-link">Projects</a>
+      </div>
+    </div>
+
+
+    <div class="mobile-nav-item">
+      <button class="mobile-submenu-title">
+        Company <i data-lucide="chevron-down" class="submenu-arrow"></i>
+      </button>
+      <div class="mobile-submenu-list">
+        <a href="about.html" class="mobile-submenu-link">Our Story</a>
+        <a href="news.html" class="mobile-submenu-link">Latest News</a>
+        <a href="contact.html" class="mobile-submenu-link">Contact Us</a>
+      </div>
+    </div>
+
+    <div class="mobile-nav-actions" style="padding: 16px 8px; display: flex; flex-direction: column; gap: 8px;">
+      <a href="contact.html" class="btn btn-primary btn-sm" style="width: 100%; text-align: center;">Request Proposal</a>
+    </div>
+  </div>
+</header>
+
+<!-- ══════════════════ HERO ══════════════════ -->
+<section class="hero-section" aria-label="Hero section">
+  <div class="hero-slider" id="hero-slider">
+    <div class="hero-slide active" style="background-image:url('images/hero-bg.jpg');"></div>
+    <div class="hero-slide" style="background-image:url('images/project-infrastructure.jpg');"></div>
+    <div class="hero-slide" style="background-image:url('images/project-port.jpg');"></div>
+    <div class="hero-slide" style="background-image:url('images/about-bg.jpg');"></div>
+  </div>
+  <div class="hero-overlay"></div>
+  <div class="container">
+    <div class="hero-content">
+      <div class="hero-badge">
+        <span class="hero-badge-dot"></span>
+        Partner for Organization Project Managers
+      </div>
+      <h1 class="hero-title">Delivering <span>Innovation</span><br>in Infrastructure through</h1>
+      <p class="hero-subtitle">Technical Excellence &nbsp;·&nbsp; <strong>Security</strong> &nbsp;·&nbsp; Procurement &nbsp;·&nbsp; <strong>Technical Solutions</strong></p>
+      <div class="hero-actions">
+        <a href="contact.html" class="btn btn-gold btn-lg">Request a Proposal</a>
+        <a href="#" class="btn btn-outline-white btn-lg" onclick="alert('Company profile PDF coming soon.');return false;">
+          <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+          Download Company Profile
+        </a>
+      </div>
+    </div>
+  </div>
+  <div class="hero-scroll" aria-hidden="true">
+    <div class="hero-scroll-line"></div>
+    <span>Scroll</span>
+  </div>
+</section>
+
+<!-- ══════════════════ STATS ══════════════════ -->
+<section class="section-md bg-white" aria-labelledby="stats-heading">
+  <div class="container">
+    <h2 id="stats-heading" class="sr-only">Company Statistics</h2>
+    <div class="stats-grid">
+      <div class="stat-card reveal">
+        <div class="stat-icon" aria-hidden="true">
+          <svg width="26" height="26" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+        </div>
+        <div class="stat-number" data-target="11" data-suffix="+"><span class="stat-count">0</span><span class="stat-suffix">+</span></div>
+        <div class="stat-label">Years of Excellence</div>
+        <div class="stat-desc">Serving Kenya since 2015</div>
+      </div>
+      <div class="stat-card reveal delay-1">
+        <div class="stat-icon" aria-hidden="true">
+          <svg width="26" height="26" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+        </div>
+        <div class="stat-number" data-target="50" data-suffix="+"><span class="stat-count">0</span><span class="stat-suffix">+</span></div>
+        <div class="stat-label">Organizational Projects</div>
+        <div class="stat-desc">Successfully delivered</div>
+      </div>
+      <div class="stat-card reveal delay-2">
+        <div class="stat-icon" aria-hidden="true">
+          <svg width="26" height="26" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><polyline points="20 6 9 17 4 12"/></svg>
+        </div>
+        <div class="stat-number" data-target="100" data-suffix="%"><span class="stat-count">0</span><span class="stat-suffix">%</span></div>
+        <div class="stat-label">Compliance Rate</div>
+        <div class="stat-desc">PPRA &amp; NCA standards</div>
+      </div>
+      <div class="stat-card reveal delay-3">
+        <div class="stat-icon" aria-hidden="true">
+          <svg width="26" height="26" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
+        </div>
+        <div class="stat-number" data-target="6" data-suffix=""><span class="stat-count">0</span><span class="stat-suffix"></span></div>
+        <div class="stat-label">Core Services</div>
+        <div class="stat-desc">Comprehensive solutions</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════ SERVICES PREVIEW ══════════════════ -->
+<section class="section bg-off-white" aria-labelledby="services-heading">
+  <div class="container">
+    <div class="section-header reveal">
+      <div class="section-badge">What We Do</div>
+      <h2 id="services-heading">Our Core Services</h2>
+      <p class="section-subtitle">Your strategic partner in world-class engineering and infrastructure solutions.</p>
+      <div class="section-divider"></div>
+    </div>
+    <div class="services-grid">
+      <div class="service-card reveal delay-1">
+        <div class="service-card-image">
+          <img src="images/Commercial-Construction-Process.jpg" alt="Infrastructure Development" loading="lazy">
+        </div>
+        <div class="service-card-body">
+          <div class="service-card-icon" aria-hidden="true">
+            <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M6 2L3 6v14a2 2 0 002 2h14a2 2 0 002-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 01-8 0"/></svg>
+          </div>
+          <h3>Infrastructure Development</h3>
+          <p>Roads, bridges, buildings, and public works projects delivered to the highest Kenyan and international standards.</p>
+          <div class="service-card-features">
+            <span class="feature-tag">Road Construction</span>
+            <span class="feature-tag">Bridge Building</span>
+            <span class="feature-tag">Public Facilities</span>
+            <span class="feature-tag">Water Systems</span>
+          </div>
+          <a href="services.html#infrastructure" class="service-card-link">
+            Learn More
+            <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </a>
+        </div>
+      </div>
+      <div class="service-card reveal delay-2">
+        <div class="service-card-image">
+          <img src="/images/borehole.webp" alt="Security Solutions" loading="lazy">
+        </div>
+        <div class="service-card-body">
+          <div class="service-card-icon" aria-hidden="true">
+            <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+          </div>
+          <h3>Borehole Service</h3>
+          <p>Advanced borehole drilling and water extraction services for rural and urban communities.</p>
+          <div class="service-card-features">
+            <span class="feature-tag">Borehole Drilling</span>
+            <span class="feature-tag">Borehole Maintance</span>
+            <span class="feature-tag">Water Extraction</span>
+            <span class="feature-tag">Emergency Response</span>
+          </div>
+          <a href="services.html#security" class="service-card-link">
+            Learn More
+            <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </a>
+        </div>
+      </div>
+      <div class="service-card reveal delay-3">
+        <div class="service-card-image">
+          <img src="/images/procurement.jpeg" alt="Government Procurement" loading="lazy">
+        </div>
+        <div class="service-card-body">
+          <div class="service-card-icon" aria-hidden="true">
+            <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M20 7H4a2 2 0 00-2 2v6a2 2 0 002 2h16a2 2 0 002-2V9a2 2 0 00-2-2z"/><path d="M16 21V5a2 2 0 00-2-2h-4a2 2 0 00-2 2v16"/></svg>
+          </div>
+          <h3>Technical Procurement</h3>
+          <p>Supply chain management and professional procurement for complex organizational and facility requirements.</p>
+          <div class="service-card-features">
+            <span class="feature-tag">Supply Chain</span>
+            <span class="feature-tag">Vendor Management</span>
+            <span class="feature-tag">Vendor Selection</span>
+            <span class="feature-tag">Quality Control</span>
+          </div>
+          <a href="services.html#procurement" class="service-card-link">
+            Learn More
+            <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </a>
+        </div>
+      </div>
+      <div class="service-card reveal delay-1">
+        <div class="service-card-image">
+          <img src="images/project.jpeg" alt="Technical Services" loading="lazy">
+        </div>
+        <div class="service-card-body">
+          <div class="service-card-icon" aria-hidden="true">
+            <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><circle cx="12" cy="12" r="3"/><path d="M19.07 4.93l-1.41 1.41M5.93 18.07l-1.41 1.41M20 12h2M2 12h2M19.07 19.07l-1.41-1.41M5.93 5.93L4.52 4.52M12 19.5v1.5M12 3v1.5"/></svg>
+          </div>
+          <h3>Technical Services</h3>
+          <p>Engineering consulting, project management, and technical support services for complex government projects.</p>
+          <div class="service-card-features">
+            <span class="feature-tag">Engineering</span>
+            <span class="feature-tag">Consulting</span>
+            <span class="feature-tag">QA/QC</span>
+            <span class="feature-tag">Project Management</span>
+          </div>
+          <a href="services.html#technical" class="service-card-link">
+            Learn More
+            <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </a>
+        </div>
+      </div>
+      <div class="service-card reveal delay-2">
+        <div class="service-card-image">
+          <img src="images/logistic.webp" alt="Logistics & Supply" loading="lazy">
+        </div>
+        <div class="service-card-body">
+          <div class="service-card-icon" aria-hidden="true">
+            <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><rect x="1" y="3" width="15" height="13"/><polygon points="16 8 20 8 23 11 23 16 16 16 16 8"/><circle cx="5.5" cy="18.5" r="2.5"/><circle cx="18.5" cy="18.5" r="2.5"/></svg>
+          </div>
+          <h3>Logistics &amp; Supply</h3>
+          <p>Comprehensive logistics management and supply chain solutions nationwide.</p>
+          <div class="service-card-features">
+            <span class="feature-tag">Fleet Management</span>
+            <span class="feature-tag">Warehousing</span>
+            <span class="feature-tag">Distribution</span>
+            <span class="feature-tag">Inventory Control</span>
+          </div>
+          <a href="services.html#logistics" class="service-card-link">
+            Learn More
+            <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </a>
+        </div>
+      </div>
+      <div class="service-card reveal delay-3">
+        <div class="service-card-image">
+          <img src="images/security.jpeg" alt="Facility Management" loading="lazy">
+        </div>
+        <div class="service-card-body">
+          <div class="service-card-icon" aria-hidden="true">
+            <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+          </div>
+          <h3>Facility Management</h3>
+          <p>Complete government facility operations, maintenance, and management services for all building types.</p>
+          <div class="service-card-features">
+            <span class="feature-tag">Maintenance</span>
+            <span class="feature-tag">Cleaning Services</span>
+            <span class="feature-tag">Security</span>
+            <span class="feature-tag">Utilities</span>
+          </div>
+          <a href="services.html#facility" class="service-card-link">
+            Learn More
+            <svg width="16" height="16" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+    <div class="text-center" style="margin-top:var(--space-xl);">
+      <a href="services.html" class="btn btn-primary">View All Services</a>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════ CERTIFICATIONS ══════════════════ -->
+<section class="certs-section" aria-labelledby="certs-heading">
+  <div class="container">
+    <div class="section-header reveal" style="margin-bottom:var(--space-lg);">
+      <div class="section-badge">Accreditations</div>
+      <h2 id="certs-heading">Certifications &amp; Accreditations</h2>
+      <p class="section-subtitle">Recognized for excellence, quality, and full regulatory compliance.</p>
+      <div class="section-divider"></div>
+    </div>
+  </div>
+  <div class="certs-marquee-outer">
+    <div class="certs-track" aria-label="Certification logos">
+      <div class="cert-item"><div class="cert-badge">ISO<br>9001<br>2024</div><div class="cert-name">ISO 9001:2024</div></div>
+      <div class="cert-item"><div class="cert-badge">NCA<br>Grade<br>1</div><div class="cert-name">NCA Grade 1</div></div>
+      <div class="cert-item"><div class="cert-badge">PPRA<br>Registered</div><div class="cert-name">PPRA Registered</div></div>
+      <div class="cert-item"><div class="cert-badge">KEBS<br>Certified</div><div class="cert-name">KEBS Certified</div></div>
+      <div class="cert-item"><div class="cert-badge">AGPO<br>Registered</div><div class="cert-name">AGPO Registered</div></div>
+      <div class="cert-item"><div class="cert-badge">OSH<br>Certified</div><div class="cert-name">OSH Certified</div></div>
+      <div class="cert-item"><div class="cert-badge">KRA<br>Compliant</div><div class="cert-name">KRA Compliant</div></div>
+      <div class="cert-item"><div class="cert-badge">NSSF<br>Registered</div><div class="cert-name">NSSF Registered</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════ FEATURED PROJECTS ══════════════════ -->
+<section class="section bg-light-gray" aria-labelledby="projects-heading">
+  <div class="container">
+    <div class="section-header reveal">
+      <div class="section-badge">Our Work</div>
+      <h2 id="projects-heading">Featured Projects</h2>
+      <p class="section-subtitle">Delivering excellence across Kenya — from water infrastructure to integrated urban surveillance.</p>
+      <div class="section-divider"></div>
+    </div>
+
+    <div class="carousel-wrapper">
+      <div class="carousel-track-outer">
+        <div class="carousel-track" id="project-carousel-track">
+          <!-- Card 1 -->
+          <div class="project-card" onclick="window.location='portfolio.html'" tabindex="0" role="button" aria-label="View Bahati Water Supply project">
+            <div class="project-card-img-wrap">
+              <img src="/images/WhatsApp Image 2026-04-02 at 18.18.20.jpeg" alt="Bahati Water Supply" class="project-card-img" loading="lazy">
+            </div>
+            <div class="project-card-body">
+              <div class="project-card-meta">
+                <span class="project-card-cat">Infrastructure</span>
+                <span class="project-card-year">2023</span>
+              </div>
+              <h3>Bahati Water Supply</h3>
+              <div class="project-card-client">
+                <svg width="13" height="13" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/></svg>
+                Nakuru County Government
+              </div>
+              <p>Construction of a high-capacity water treatment plant and 30km distribution network serving 50,000 residents.</p>
+              <div class="project-highlights">
+                <span class="project-highlight-tag">Water Treatment</span>
+                <span class="project-highlight-tag">30km Piping</span>
+                <span class="project-highlight-tag">Clean Energy</span>
+              </div>
+              <div class="project-card-budget">NAWASCO project</div>
+            </div>
+          </div>
+          <!-- Card 2 -->
+          <div class="project-card" onclick="window.location='portfolio.html'" tabindex="0" role="button" aria-label="View Naivasha Sewerage Construction project">
+            <div class="project-card-img-wrap">
+              <img src="/images/WhatsApp Image 2026-04-02 at 18.19.47.jpeg" alt="Naivasha Sewerage Construction" class="project-card-img" loading="lazy">
+            </div>
+            <div class="project-card-body">
+              <div class="project-card-meta">
+                <span class="project-card-cat">Infrastructure</span>
+                <span class="project-card-year">2024</span>
+              </div>
+              <h3>Naivasha Sewerage Construction</h3>
+              <div class="project-card-client">
+                <svg width="13" height="13" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/></svg>
+                Naivasha Municipal Board
+              </div>
+              <p>Modernization and expansion of the Naivasha urban sewerage system, including eco-friendly waste processing facilities.</p>
+              <div class="project-highlights">
+                <span class="project-highlight-tag">Waste Management</span>
+                <span class="project-highlight-tag">Urban Expansion</span>
+                <span class="project-highlight-tag">Eco-Friendly</span>
+              </div>
+              <div class="project-card-budget">NAWASCO Partneship</div>
+            </div>
+          </div>
+          <!-- Card 3 -->
+          <div class="project-card" onclick="window.location='portfolio.html'" tabindex="0" role="button" aria-label="View Mombasa Port Modernization project">
+            <div class="project-card-img-wrap">
+              <img src="images/road.jpeg" alt="Mombasa Port Modernization" class="project-card-img" loading="lazy">
+            </div>
+            <div class="project-card-body">
+              <div class="project-card-meta">
+                <span class="project-card-cat">Infrastructure</span>
+                <span class="project-card-year">2023</span>
+              </div>
+              <h3>Nakuru Mairo kumi grading</h3>
+              <div class="project-card-client">
+                <svg width="13" height="13" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/></svg>
+                Kenya County Roads
+              </div>
+              <p>Upgradation of Roads to facillitate easier transportation and improved safety.</p>
+              <div class="project-highlights">
+                <span class="project-highlight-tag">35% Capacity Increase</span>
+                <span class="project-highlight-tag">New Cranes</span>
+                <span class="project-highlight-tag">Digital Systems</span>
+              </div>
+              <div class="project-card-budget">Government Project</div>
+            </div>
+          </div>
+          <!-- Card 4 -->
+          <div class="project-card" onclick="window.location='portfolio.html'" tabindex="0" role="button" aria-label="View County Government Headquarters project">
+            <div class="project-card-img-wrap">
+              <img src="images/school.jpg" alt="County Government Headquarters" class="project-card-img" loading="lazy">
+            </div>
+            <div class="project-card-body">
+              <div class="project-card-meta">
+                <span class="project-card-cat">Infrastructure</span>
+                <span class="project-card-year">2024</span>
+              </div>
+              <h3>Classroom Construction</h3>
+              <div class="project-card-client">
+                <svg width="13" height="13" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M3 9l9-7 9 7v11a2 2 0 01-2 2H5a2 2 0 01-2-2z"/></svg>
+                Laikipia County Government
+              </div>
+              <p>Construction of modern classrooms with sustainable green building design.</p>
+              <div class="project-highlights">
+                <span class="project-highlight-tag">Complete classroom</span>
+                <span class="project-highlight-tag">Green Building</span>
+                <span class="project-highlight-tag">Energy Efficient</span>
+              </div>
+              <div class="project-card-budget">Laikipia County Project</div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="carousel-controls">
+        <button class="carousel-btn" id="carousel-prev" aria-label="Previous projects">
+          <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M15 18l-6-6 6-6"/></svg>
+        </button>
+        <div class="carousel-dots" role="tablist">
+          <button class="carousel-dot active" aria-label="Slide 1" role="tab"></button>
+          <button class="carousel-dot" aria-label="Slide 2" role="tab"></button>
+          <button class="carousel-dot" aria-label="Slide 3" role="tab"></button>
+          <button class="carousel-dot" aria-label="Slide 4" role="tab"></button>
+        </div>
+        <button class="carousel-btn" id="carousel-next" aria-label="Next projects">
+          <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path d="M9 18l6-6-6-6"/></svg>
+        </button>
+      </div>
+    </div>
+
+    <div class="text-center" style="margin-top:var(--space-xl);">
+      <a href="portfolio.html" class="btn btn-primary">View Full Portfolio</a>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════ TRUST & FAQ ══════════════════ -->
+<section class="section" id="faq" aria-labelledby="faq-heading">
+  <div class="container">
+    <div class="faq-trust-grid">
+      <!-- Left: Trust Metrics -->
+      <div class="trust-container reveal">
+        <div class="section-header" style="text-align:left;align-items:flex-start;">
+          <div class="section-badge">Project Excellence</div>
+          <h2 id="faq-heading">Trust & Reliability</h2>
+          <p class="section-subtitle" style="margin-left:0;max-width:100%;">Our commitment to transparency and performance metrics.</p>
+        </div>
+        
+        <div class="trust-metrics-card">
+          <div class="rating-block">
+            <div class="rating-value">4.9<span style="font-size:24px;color:var(--color-gray);margin-left:4px;">/5</span></div>
+            <div class="rating-stars">
+              <i data-lucide="star" fill="currentColor"></i>
+              <i data-lucide="star" fill="currentColor"></i>
+              <i data-lucide="star" fill="currentColor"></i>
+              <i data-lucide="star" fill="currentColor"></i>
+              <i data-lucide="star" fill="currentColor" style="opacity:0.4;"></i>
+            </div>
+            <div class="rating-label">Project Success Rating</div>
+          </div>
+          
+          <div class="trust-badges-grid">
+            <div class="trust-badge-item">
+              <div class="trust-badge-icon"><i data-lucide="shield-check"></i></div>
+              <span class="trust-badge-text">PPRA Registered</span>
+            </div>
+            <div class="trust-badge-item">
+              <div class="trust-badge-icon"><i data-lucide="award"></i></div>
+              <span class="trust-badge-text">ISO Certified</span>
+            </div>
+            <div class="trust-badge-item">
+              <div class="trust-badge-icon"><i data-lucide="users"></i></div>
+              <span class="trust-badge-text">98% Retention</span>
+            </div>
+            <div class="trust-badge-item">
+              <div class="trust-badge-icon"><i data-lucide="briefcase"></i></div>
+              <span class="trust-badge-text">50+ Major Govt Projects</span>
+            </div>
+          </div>
+          
+          <div style="margin-top:var(--space-lg); text-align:center;">
+             <a href="portfolio.html" class="btn btn-primary" style="width:100%;">View Success Stories</a>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right: FAQ Accordion -->
+      <div class="faq-container reveal delay-1">
+        <div class="section-header" style="text-align:left;align-items:flex-start;">
+          <div class="section-badge">FAQ</div>
+          <h2>Common Inquiries</h2>
+          <p class="section-subtitle" style="margin-left:0;max-width:100%;">Quick answers to frequently asked questions about our operations.</p>
+        </div>
+
+        <div class="accordion">
+          <!-- Item 1 -->
+          <div class="accordion-item">
+            <button class="accordion-header">
+              What government agencies does Eldan work with?
+              <span class="accordion-icon">+</span>
+            </button>
+            <div class="accordion-body">
+              <div class="accordion-body-inner">
+                <p>We work with various ministries and county governments across Kenya. Our notable partners include the Ministry of Infrastructure, KURA, and KENHA. You can see specific agency projects in our <a href="portfolio.html">Portfolio</a>.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Item 2 -->
+          <div class="accordion-item">
+            <button class="accordion-header">
+              Is Eldan Company registered with the PPRA?
+              <span class="accordion-icon">+</span>
+            </button>
+            <div class="accordion-body">
+              <div class="accordion-body-inner">
+                <p>Yes, we are a fully registered and compliant entity under the Public Procurement Regulatory Authority (PPRA). We strictly follow the Public Procurement and Asset Disposal Act of Kenya.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Item 3 -->
+          <div class="accordion-item">
+            <button class="accordion-header">
+              What is your technical capacity for large projects?
+              <span class="accordion-icon">+</span>
+            </button>
+            <div class="accordion-body">
+              <div class="accordion-body-inner">
+                <p>We have the financial and technical capability to manage multi-billion shilling projects. Our equipment fleet and specialized engineering teams are capable of delivering Tier 1 infrastructure works.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Item 4 -->
+          <div class="accordion-item">
+            <button class="accordion-header">
+              How do you ensure quality and safety standards?
+              <span class="accordion-icon">+</span>
+            </button>
+            <div class="accordion-body">
+              <div class="accordion-body-inner">
+                <p>Every project undergoes rigorous Quality Assurance (QA) and Quality Control (QC) protocols based on ISO 9001 standards. We also maintain a strict 100% OSHA compliance safety record on all sites.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Item 5 -->
+          <div class="accordion-item">
+            <button class="accordion-header">
+              How can we partner for a project opportunity?
+              <span class="accordion-icon">+</span>
+            </button>
+            <div class="accordion-body">
+              <div class="accordion-body-inner">
+                <p>We are always open to strategic collaborations. Agencies or partners can reach out through our <a href="contact.html">Request a Proposal</a> portal to discuss joint venture or sub-contracting opportunities.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════ CTA SECTION ══════════════════ -->
+<section class="cta-section" style="background-image:url('images/about-bg.jpg');" aria-labelledby="cta-heading">
+  <div class="cta-overlay"></div>
+  <div class="container">
+    <div class="cta-content reveal">
+      <div class="section-badge" style="background:rgba(212,175,55,0.15);color:var(--color-gold);border:1px solid rgba(212,175,55,0.3);">Partner With Us</div>
+      <h2 id="cta-heading" style="margin-top:var(--space-sm);">Ready to Partner with Eldan Company?</h2>
+      <p>Let's discuss your next project. Our team of experts is ready to deliver excellence.</p>
+      <div class="cta-actions">
+        <a href="contact.html" class="btn btn-gold btn-lg">Request a Proposal</a>
+        <a href="#" class="btn btn-outline-white btn-lg" onclick="alert('PDF coming soon.');return false;">
+          <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path d="M21 15v4a2 2 0 01-2 2H5a2 2 0 01-2-2v-4"/><polyline points="7 10 12 15 17 10"/><line x1="12" y1="15" x2="12" y2="3"/></svg>
+          Download Company Profile
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════ FOOTER ══════════════════ -->
+<footer class="ui-footer">
+  <div class="ui-footer-inner">
+    <div class="ui-footer-grid">
+      <!-- Company Information -->
+      <div>
+        <div class="ui-footer-logo-row">
+          <div style="background-color: var(--color-primary); color: white; width: 32px; height: 32px; border-radius: 9999px; display: flex; align-items: center; justify-content: center; font-weight: bold;">E</div>
+          <span class="ui-footer-logo-text">Eldan Company Ltd</span>
+        </div>
+
+        <p class="ui-footer-desc">
+          Trusted government partner delivering excellence in infrastructure, security, and procurement since 2015.
+        </p>
+
+        <ul class="ui-footer-social">
+          <li>
+            <a href="#" aria-label="Facebook">
+              <svg class="ui-footer-icon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+            </a>
+          </li>
+          <li>
+            <a href="#" aria-label="Instagram">
+              <svg class="ui-footer-icon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/></svg>
+            </a>
+          </li>
+          <li>
+            <a href="#" aria-label="Twitter">
+              <svg class="ui-footer-icon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 4s-.7 2.1-2 3.4c1.6 10-9.4 17.3-18 11.6 2.2.1 4.4-.6 6-2C3 15.5.5 9.6 3 5c2.2 2.6 5.6 4.1 9 4-.9-4.2 4-6.6 7-3.8 1.1 0 3-1.2 3-1.2z"/></svg>
+            </a>
+          </li>
+          <li>
+            <a href="#" aria-label="Dribbble">
+              <svg class="ui-footer-icon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M19.13 5.09C15.22 9.14 10 10.44 2.25 10.94"/><path d="M21.75 12.84c-6.62-1.41-12.14 1-16.38 6.32"/><path d="M8.56 2.75c4.37 6 6 9.42 8 17.72"/></svg>
+            </a>
+          </li>
+        </ul>
+      </div>
+
+      <!-- Link Columns -->
+      <div class="ui-footer-nav-grid">
+        <div class="ui-footer-col">
+          <p class="ui-footer-col-title">About Us</p>
+          <ul class="ui-footer-col-list">
+            <li><a href="about.html">Company History</a></li>
+            <li><a href="about.html#team">Meet the Team</a></li>
+            <li><a href="#">Employee Handbook</a></li>
+            <li><a href="#">Careers</a></li>
+          </ul>
+        </div>
+
+        <div class="ui-footer-col">
+          <p class="ui-footer-col-title">Our Services</p>
+          <ul class="ui-footer-col-list">
+            <li><a href="services.html">Infrastructure Construction</a></li>
+            <li><a href="services.html">Procurement Services</a></li>
+            <li><a href="services.html">Project Management</a></li>
+            <li><a href="services.html">ICT Solutions</a></li>
+          </ul>
+        </div>
+
+        <div class="ui-footer-col">
+          <p class="ui-footer-col-title">Helpful Links</p>
+          <ul class="ui-footer-col-list">
+            <li><a href="#">FAQs</a></li>
+            <li><a href="contact.html">Support</a></li>
+            <li>
+              <a href="contact.html">
+                <span>Live Chat</span>
+                <span class="ui-footer-indicator">
+                  <span class="ui-footer-indicator-ping"></span>
+                  <span class="ui-footer-indicator-dot"></span>
+                </span>
+              </a>
+            </li>
+          </ul>
+        </div>
+
+        <div class="ui-footer-col">
+          <p class="ui-footer-col-title">Contact Us</p>
+          <ul class="ui-footer-col-list">
+            <li>
+              <a href="mailto:info@eldancompanyltd.com" class="group">
+                <svg class="ui-footer-icon" style="width:16px; height:16px;" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+                <span>info@eldancompanyltd.com</span>
+              </a>
+            </li>
+            <li>
+              <a href="tel:+254722377020" class="group">
+                <svg class="ui-footer-icon" style="width:16px; height:16px;" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                <span>+254 722 377 020</span>
+              </a>
+            </li>
+            <li style="display:flex; justify-content:flex-start;">
+              <span style="gap:6px; cursor:default; align-items:flex-start; display:flex;">
+                <svg class="ui-footer-icon" style="width:16px; height:16px; margin-top:2px; flex-shrink:0;" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+                <address style="font-style:normal;">P.O BOX 442-20100<br>Nakuru, Kenya</address>
+              </span>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <!-- Bottom Copy -->
+    <div class="ui-footer-bottom">
+      <div class="ui-footer-bottom-inner">
+        <p><span>All rights reserved.</span></p>
+        <p class="ui-footer-copyright">&copy; 2025 Eldan Company Ltd</p>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<!-- WhatsApp Float -->
+<a href="https://wa.me/254722377020?text=Hello%2C%20I'm%20interested%20in%20Eldan%20Company%20services." class="whatsapp-float" target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp">
+  <svg width="28" height="28" fill="currentColor" viewBox="0 0 24 24"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+</a>
+
+<!-- Scripts deferred for maximum render speed -->
+<script src="https://unpkg.com/lenis@1.1.20/dist/lenis.min.js" defer></script>
+<script src="https://unpkg.com/lucide@latest" defer></script>
+<script defer>
+  document.addEventListener('DOMContentLoaded', function() {
+    if (typeof lucide !== 'undefined') lucide.createIcons();
+  });
+</script>
+<script src="js/main.js" defer></script>
+<script src="js/home.js" defer></script>
+<script src="js/wave.js" defer></script>
+</body>
+</html>

@@ -1,0 +1,400 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  
+  <!-- Performance: DNS prefetch & preconnect for external CDNs -->
+  <link rel="dns-prefetch" href="https://unpkg.com">
+  <link rel="preconnect" href="https://unpkg.com" crossorigin>
+  <link rel="dns-prefetch" href="https://images.unsplash.com">
+  <!-- Preload critical assets for instant LCP -->
+  <link rel="preload" as="image" href="images/logo.png">
+  <link rel="preload" as="image" href="images/hero-bg.jpg">
+  
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <!-- Favicon -->
+  <link rel="icon" href="images/logo.png" type="image/png">
+  <title>News & Updates | Eldan Company Ltd – Since 2015</title>
+  <meta name="description" content="Stay updated with the latest news, announcements, and active organizational procurement opportunities from Eldan Company Ltd since 2015.">
+  <link rel="canonical" href="https://eldancompanyltd.com/news.html">
+  <link rel="stylesheet" href="css/styles.css">
+  <link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/navbar.css">
+</head>
+<body>
+
+<!-- ══════════════════ HEADER ══════════════════ -->
+<header class="site-header">
+  <div class="header-inner">
+    <!-- Logo -->
+    <a href="index.html" class="site-logo" aria-label="Eldan Company Ltd – Home">
+      <img src="images/logo.png" alt="Eldan Logo" fetchpriority="high" style="height: 36px; border-radius: 4px; object-fit: contain;">
+      <div class="logo-text">
+        <span class="logo-name">Eldan Company</span>
+      </div>
+    </a>
+
+    <!-- Desktop Nav -->
+    <nav class="main-nav" aria-label="Main Navigation">
+      <div class="nav-item">
+        <a href="index.html" class="nav-link">Home</a>
+      </div>
+
+      <!-- Features Dropdown -->
+      <div class="nav-item">
+        <button class="nav-link" aria-haspopup="true" aria-expanded="false">
+          Features <i data-lucide="chevron-down"></i>
+        </button>
+        <div class="nav-dropdown dropdown-grid cols-2">
+          <a href="services.html" class="dropdown-item">
+            <div class="dropdown-item-title">Infrastructure</div>
+            <div class="dropdown-item-desc">Road building, civil engineering, and urban development.</div>
+          </a>
+          <a href="services.html" class="dropdown-item">
+            <div class="dropdown-item-title">Security</div>
+            <div class="dropdown-item-desc">Integrated security systems and risk management.</div>
+          </a>
+          <a href="services.html" class="dropdown-item">
+            <div class="dropdown-item-title">Procurement</div>
+            <div class="dropdown-item-desc">Institutional supply chain and technical sourcing.</div>
+          </a>
+          <a href="portfolio.html" class="dropdown-item">
+            <div class="dropdown-item-title">Projects</div>
+            <div class="dropdown-item-desc">Explore our completed institutional projects.</div>
+          </a>
+        </div>
+      </div>
+
+
+      <!-- About Dropdown -->
+      <div class="nav-item">
+        <button class="nav-link" aria-haspopup="true" aria-expanded="false">
+          Company <i data-lucide="chevron-down"></i>
+        </button>
+        <div class="nav-dropdown">
+          <a href="about.html" class="dropdown-item">
+            <div class="dropdown-item-icon-wrap">
+              <i data-lucide="book-open" class="dropdown-item-icon"></i>
+              <div class="dropdown-item-title">Our Story</div>
+            </div>
+          </a>
+          <a href="news.html" class="dropdown-item">
+            <div class="dropdown-item-icon-wrap">
+              <i data-lucide="life-buoy" class="dropdown-item-icon"></i>
+              <div class="dropdown-item-title">Latest News</div>
+            </div>
+          </a>
+          <a href="contact.html" class="dropdown-item">
+            <div class="dropdown-item-icon-wrap">
+              <i data-lucide="info" class="dropdown-item-icon"></i>
+              <div class="dropdown-item-title">Contact Us</div>
+            </div>
+          </a>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Actions -->
+    <div class="header-actions">
+      <button class="theme-toggle" id="theme-toggle" aria-label="Toggle theme">
+        <i data-lucide="moon" class="icon-moon"></i>
+        <i data-lucide="sun" class="icon-sun"></i>
+      </button>
+      <a href="contact.html" class="btn btn-primary btn-sm">Request Proposal</a>
+      
+      <!-- Mobile Trigger -->
+      <button class="mobile-trigger" aria-label="Toggle menu" aria-expanded="false">
+        <svg width="20" height="20" viewBox="0 0 20 20" fill="none" xmlns="http://www.w3.org/2000/svg">
+          <rect class="line-1" x="3" y="6" width="14" height="2" rx="1" fill="currentColor"/>
+          <rect class="line-2" x="3" y="9" width="14" height="2" rx="1" fill="currentColor"/>
+          <rect class="line-3" x="3" y="12" width="14" height="2" rx="1" fill="currentColor"/>
+        </svg>
+      </button>
+    </div>
+  </div>
+
+  <!-- Mobile Nav Panel -->
+  <div class="mobile-nav-panel">
+    <div class="mobile-nav-item">
+      <a href="index.html" class="mobile-nav-link">Home</a>
+    </div>
+    
+    <div class="mobile-nav-item">
+      <button class="mobile-submenu-title">
+        Services <i data-lucide="chevron-down" class="submenu-arrow"></i>
+      </button>
+      <div class="mobile-submenu-list">
+        <a href="services.html" class="mobile-submenu-link">Infrastructure</a>
+        <a href="services.html" class="mobile-submenu-link">Security</a>
+        <a href="services.html" class="mobile-submenu-link">Procurement</a>
+        <a href="portfolio.html" class="mobile-submenu-link">Projects</a>
+      </div>
+    </div>
+
+
+    <div class="mobile-nav-item">
+      <button class="mobile-submenu-title">
+        Company <i data-lucide="chevron-down" class="submenu-arrow"></i>
+      </button>
+      <div class="mobile-submenu-list">
+        <a href="about.html" class="mobile-submenu-link">Our Story</a>
+        <a href="news.html" class="mobile-submenu-link">Latest News</a>
+        <a href="contact.html" class="mobile-submenu-link">Contact Us</a>
+      </div>
+    </div>
+
+    <div class="mobile-nav-actions" style="padding: 16px 8px; display: flex; flex-direction: column; gap: 8px;">
+      <a href="contact.html" class="btn btn-primary btn-sm" style="width: 100%; text-align: center;">Request Proposal</a>
+    </div>
+  </div>
+</header>
+
+<!-- ══════════════════ PAGE HEADER ══════════════════ -->
+<section class="page-header" style="background-image: linear-gradient(rgba(10,25,47,0.85), rgba(10,25,47,0.85)), url('https://images.unsplash.com/photo-1450101499163-c8848c66ca85?auto=format&fit=crop&q=80&w=1920');">
+  <div class="container">
+    <div class="page-header-content reveal">
+      <h1>News &amp; Updates</h1>
+      <p>Stay updated with the latest organizational news and active procurement opportunities.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════ PROJECTS SECTION ══════════════════ -->
+<section id="projects" class="section bg-off-white" style="padding-bottom:var(--space-xl);">
+  <div class="container">
+    <div class="section-header reveal">
+      <div class="section-badge" style="background:rgba(212,175,55,0.1); color:var(--color-navy); border-color:var(--color-gold);">Opportunities</div>
+      <h2>Active Projects</h2>
+      <p class="section-subtitle">Current procurement and sub-contracting opportunities in compliance with PPRA regulations.</p>
+    </div>
+
+    <div class="table-container reveal delay-1">
+      <table class="data-table">
+        <thead>
+          <tr>
+              <th>Bid Reference</th>
+              <th>Description</th>
+              <th>Category</th>
+              <th>Deadline</th>
+              <th>Action</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>ELD/T/2025/088</strong></td>
+            <td>Provision of Integrated Network Infrastructure for County Surveillance Center</td>
+            <td><span class="feature-tag">Security & ICT</span></td>
+            <td>28th June 2025</td>
+            <td><a href="#" class="btn btn-outline-navy btn-sm" onclick="alert('Document download unavailable.'); return false;">Download PDF</a></td>
+          </tr>
+          <tr>
+            <td><strong>ELD/T/2025/092</strong></td>
+            <td>Supply and Commissioning of Solar-Powered Water Pumping Systems</td>
+            <td><span class="feature-tag">Green Energy</span></td>
+            <td>12th July 2025</td>
+            <td><a href="#" class="btn btn-outline-navy btn-sm" onclick="alert('Document download unavailable.'); return false;">Download PDF</a></td>
+          </tr>
+          <tr>
+            <td><strong>ELD/PQ/2025/110</strong></td>
+            <td>Pre-qualification of Sub-contractors for Multi-Storey Building Works</td>
+            <td><span class="feature-tag">Civil Works</span></td>
+            <td>20th August 2025</td>
+            <td><a href="#" class="btn btn-outline-navy btn-sm" onclick="alert('Document download unavailable.'); return false;">Download PDF</a></td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div style="margin-top:var(--space-md);" class="reveal delay-2">
+      <h3>Supplier Notice</h3>
+      <p style="color:var(--color-text-light);">All bidders must attach valid KRA PIN, Tax Compliance Certificate, Business Registration/Incorporation Certificate, and an AGPO certificate where applicable. Eldan Company Ltd reserves the right to accept or reject any bid.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════ LATEST NEWS ══════════════════ -->
+<section class="section" id="news">
+  <div class="container">
+    <div class="news-tabs reveal delay-1">
+      <button class="news-tab active" data-tab="all">All Updates</button>
+      <button class="news-tab" data-tab="news">Latest News</button>
+      <button class="news-tab" data-tab="projects">Ongoing Bids</button>
+      <button class="news-tab" data-tab="awards">Project Awards</button>
+    </div>
+    <div class="section-header reveal">
+      <div class="section-badge">Announcements</div>
+      <h2>Latest Company News</h2>
+      <div class="section-divider"></div>
+    </div>
+
+    <div class="news-grid">
+      <!-- News 1 -->
+      <article class="news-card reveal delay-1">
+        <div class="news-card-img-wrap">
+          <img src="images/cert.jpeg" alt="Award recognition" class="news-img" loading="lazy">
+        </div>
+        <div class="news-card-body">
+          <div class="news-meta">
+            <span>May 15, 2024</span> &nbsp;&bull;&nbsp; <span>Press Release</span>
+          </div>
+          <h3>Eldan Company Receives 'Contractor of the Year' Award</h3>
+          <p>We are proud to announce that our dedication to high-quality infrastructure development has been recognized at the Annual Construction Excellence Awards.</p>
+          <a href="#" class="news-link">Read More →</a>
+        </div>
+      </article>
+
+      <!-- News 2 -->
+      <article class="news-card reveal delay-2">
+        <div class="news-card-img-wrap">
+           <img src="images/recertified.jpeg" alt="Naivasha Project Update" class="news-img" loading="lazy">
+        </div>
+        <div class="news-card-body">
+          <div class="news-meta">
+            <span>May 02, 2025</span> &nbsp;&bull;&nbsp; <span>Project Update</span>
+          </div>
+          <h3>Naivasha Sewerage expansion hits 85% Milestone</h3>
+          <p>The urban modernization project in Naivasha is entering its final phase. Once completed, the system will serve over 80,000 residents with eco-friendly waste solutions.</p>
+          <a href="portfolio.html" class="news-link">View Project Details →</a>
+        </div>
+      </article>
+
+      <!-- News 3 -->
+      <article class="news-card reveal delay-3">
+        <div class="news-card-img-wrap">
+           <img src="images/recertified.jpeg" alt="ISO Certification" class="news-img" loading="lazy">
+        </div>
+        <div class="news-card-body">
+          <div class="news-meta">
+            <span>March 12, 2025</span> &nbsp;&bull;&nbsp; <span>Certification</span>
+          </div>
+          <h3>Eldan Re-certified with ISO 9001:2025 Standards</h3>
+          <p>Maintaining the highest standards of quality management. Our 2025 certification ensures that every project meets the rigorous international engineering benchmarks.</p>
+          <a href="about.html" class="news-link">View Certifications →</a>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════ FOOTER ══════════════════ -->
+<footer class="ui-footer">
+  <div class="ui-footer-inner">
+    <div class="ui-footer-grid">
+      <!-- Company Information -->
+      <div>
+        <div class="ui-footer-logo-row">
+          <div style="background-color: var(--color-primary); color: white; width: 32px; height: 32px; border-radius: 9999px; display: flex; align-items: center; justify-content: center; font-weight: bold;">E</div>
+          <span class="ui-footer-logo-text">Eldan Company Ltd</span>
+        </div>
+
+        <p class="ui-footer-desc">
+          Trusted government partner delivering excellence in infrastructure, security, and procurement since 2015.
+        </p>
+
+        <ul class="ui-footer-social">
+          <li>
+            <a href="#" aria-label="Facebook">
+              <svg class="ui-footer-icon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+            </a>
+          </li>
+          <li>
+            <a href="#" aria-label="Instagram">
+              <svg class="ui-footer-icon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="20" x="2" y="2" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" x2="17.51" y1="6.5" y2="6.5"/></svg>
+            </a>
+          </li>
+          <li>
+            <a href="#" aria-label="Twitter">
+              <svg class="ui-footer-icon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 4s-.7 2.1-2 3.4c1.6 10-9.4 17.3-18 11.6 2.2.1 4.4-.6 6-2C3 15.5.5 9.6 3 5c2.2 2.6 5.6 4.1 9 4-.9-4.2 4-6.6 7-3.8 1.1 0 3-1.2 3-1.2z"/></svg>
+            </a>
+          </li>
+          <li>
+            <a href="#" aria-label="Dribbble">
+              <svg class="ui-footer-icon" xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M19.13 5.09C15.22 9.14 10 10.44 2.25 10.94"/><path d="M21.75 12.84c-6.62-1.41-12.14 1-16.38 6.32"/><path d="M8.56 2.75c4.37 6 6 9.42 8 17.72"/></svg>
+            </a>
+          </li>
+        </ul>
+      </div>
+
+      <!-- Link Columns -->
+      <div class="ui-footer-nav-grid">
+        <div class="ui-footer-col">
+          <p class="ui-footer-col-title">About Us</p>
+          <ul class="ui-footer-col-list">
+            <li><a href="about.html">Company History</a></li>
+            <li><a href="about.html#team">Meet the Team</a></li>
+            <li><a href="#">Employee Handbook</a></li>
+            <li><a href="#">Careers</a></li>
+          </ul>
+        </div>
+
+        <div class="ui-footer-col">
+          <p class="ui-footer-col-title">Our Services</p>
+          <ul class="ui-footer-col-list">
+            <li><a href="services.html">Infrastructure Construction</a></li>
+            <li><a href="services.html">Procurement Services</a></li>
+            <li><a href="services.html">Project Management</a></li>
+            <li><a href="services.html">ICT Solutions</a></li>
+          </ul>
+        </div>
+
+        <div class="ui-footer-col">
+          <p class="ui-footer-col-title">Helpful Links</p>
+          <ul class="ui-footer-col-list">
+            <li><a href="#">FAQs</a></li>
+            <li><a href="contact.html">Support</a></li>
+            <li>
+              <a href="contact.html">
+                <span>Live Chat</span>
+                <span class="ui-footer-indicator">
+                  <span class="ui-footer-indicator-ping"></span>
+                  <span class="ui-footer-indicator-dot"></span>
+                </span>
+              </a>
+            </li>
+          </ul>
+        </div>
+
+        <div class="ui-footer-col">
+          <p class="ui-footer-col-title">Contact Us</p>
+          <ul class="ui-footer-col-list">
+            <li>
+              <a href="mailto:info@eldancompanyltd.com" class="group">
+                <svg class="ui-footer-icon" style="width:16px; height:16px;" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect width="20" height="16" x="2" y="4" rx="2"/><path d="m22 7-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7"/></svg>
+                <span>info@eldancompanyltd.com</span>
+              </a>
+            </li>
+            <li>
+              <a href="tel:+254722377020" class="group">
+                <svg class="ui-footer-icon" style="width:16px; height:16px;" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                <span>0722 377 020 / 0722 860 629<br>Fax: 051 221 2243</span>
+              </a>
+            </li>
+            <li style="display:flex; justify-content:center;">
+              <span style="gap:6px; cursor:default; align-items:flex-start;">
+                <svg class="ui-footer-icon" style="width:16px; height:16px; margin-top:2px;" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+                <address>P.O BOX 442-20100<br>Nakuru, Kenya</address>
+              </span>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </div>
+
+    <!-- Bottom Copy -->
+    <div class="ui-footer-bottom">
+      <div class="ui-footer-bottom-inner">
+        <p><span>All rights reserved.</span></p>
+        <p class="ui-footer-copyright">&copy; 2025 Eldan Company Ltd</p>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="https://unpkg.com/lucide@latest" defer></script>
+<script defer>document.addEventListener("DOMContentLoaded",function(){if(typeof lucide!=="undefined")lucide.createIcons();});</script>
+<script src="js/main.js" defer></script>
+<script src="js/wave.js" defer></script>
+</body>
+</html>
